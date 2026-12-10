@@ -33,6 +33,15 @@ The patcher checks every file of your image against the original before it start
 
 Play the new image in PCSX2 (or Batocera / RetroArch with PCSX2), or burn it to a DVD-R.
 
+### Upscaling in PCSX2
+
+The game's backgrounds are built from small tiles. With a hardware renderer, thin dark lines can show between the tiles, a grid that gets more obvious at higher resolutions. PCSX2's **Round Sprite** setting removes it. Either:
+
+- in PCSX2, right-click the game > Properties > Graphics > Upscaling Fixes, tick **Manual Hardware Fixes** and set **Round Sprite** to **Full**, or
+- copy [`SLPS-25025_21F7F876.ini`](patches/SLPS-25025_21F7F876.ini) (also in the release zip) into PCSX2's `gamesettings` folder (on Batocera: `\\BATOCERA\share\system\configs\PCSX2\gamesettings`). It only applies to the patched game.
+
+The software renderer has no grid at all, but it can't upscale.
+
 Patched image: CRC32 `94C576D0`, MD5 `2ca1611c25df626020ef861e586beb3a`.
 
 ## What's translated

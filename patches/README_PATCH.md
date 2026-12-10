@@ -21,6 +21,12 @@ a different version or has been modified. It then writes a new image and leaves 
 image is smaller than the retail one (about 1.8 GB), because the retail dump's padding is not kept. It runs in PCSX2
 and can be burned to a DVD-R.
 
+## Upscaling (PCSX2 hardware renderers)
+The backgrounds are built from tiles, and an upscaled hardware renderer can show a grid of thin dark lines between
+them. Set Round Sprite to Full (game Properties > Graphics > Upscaling Fixes, with Manual Hardware Fixes ticked), or
+copy `SLPS-25025_21F7F876.ini` from this zip into PCSX2's `gamesettings` folder
+(on Batocera: `\\BATOCERA\share\system\configs\PCSX2\gamesettings`).
+
 ## What is translated
 - All story and event dialogue, including speaker names and the player-name insertion.
 - The name entry screen opens on an ABC page, and typed names show in the normal dialogue font.

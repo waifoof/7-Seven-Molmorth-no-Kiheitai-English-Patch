@@ -19,7 +19,7 @@ jobs:
       - name: Build zip
         run: |
           cd patches
-          zip -9 ../Seven-English-Patch-v1.0.zip seven_en.molpatch seven_en.molpatch.2 seven_en.molpatch.3 seven_en.molpatch.4 seven_en.molpatch.5 apply_patch.py README_PATCH.md
+          zip -9 ../Seven-English-Patch-v1.0.zip seven_en.molpatch seven_en.molpatch.2 seven_en.molpatch.3 seven_en.molpatch.4 seven_en.molpatch.5 apply_patch.py README_PATCH.md SLPS-25025_21F7F876.ini
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0
