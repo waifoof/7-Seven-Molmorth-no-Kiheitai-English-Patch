@@ -1,0 +1,29 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "patches/**"
+      - ".github/release-notes.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build zip
+        run: |
+          cd patches
+          zip -9 ../Seven-English-Patch-v1.0.zip seven_en.molpatch seven_en.molpatch.2 seven_en.molpatch.3 seven_en.molpatch.4 seven_en.molpatch.5 apply_patch.py README_PATCH.md
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0
+          name: v1.0
+          body_path: .github/release-notes.md
+          make_latest: true
+          files: Seven-English-Patch-v1.0.zip
