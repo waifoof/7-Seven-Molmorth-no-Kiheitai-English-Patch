@@ -14,9 +14,29 @@ The patch covers the whole game: the main story, every menu and the hand-drawn l
 
 ## Download
 
-Get the patch from the [Releases](../../releases) page. The zip holds the patch (in five parts), the patcher script and a readme.
+Get the patch from the [Releases](../../releases) page. There are two downloads:
+
+- **Seven-English-Patch-v1.0-xdelta.zip**: a standard `.xdelta` patch, for Delta Patcher or xdelta3.
+- **Seven-English-Patch-v1.0.zip**: the Python patcher, which also accepts other dumps of the v2.00 disc and folders of extracted files.
+
+Both give the same English image.
 
 ## How to patch
+
+### With xdelta (easiest)
+
+1. You need the retail dump **7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso**: 3,846,078,464 bytes, MD5 `4d1e1480c94017a9705978c6f9ded527`. This repo does not include the game.
+2. Unzip `Seven-English-Patch-v1.0-xdelta.zip` and apply `seven_en.xdelta` to the ISO with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher), [xdelta3](https://github.com/jmacd/xdelta-gpl/releases). From a command prompt:
+
+   ```
+   xdelta3 -d -s "7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso" seven_en.xdelta "Seven (English).iso"
+   ```
+
+   Delta Patcher can patch the ISO in place, so copy your dump first if you want to keep the Japanese version.
+
+The xdelta only works on that exact dump. If your image has a different MD5, use the Python patcher below.
+
+### With the Python patcher
 
 1. You need your own disc image of the Japanese game: **7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso** (SLPS-25025). This repo does not include the game. A folder with the extracted disc files works too.
 2. Install [Python](https://www.python.org/) 3.8 or newer. No extra packages are needed.

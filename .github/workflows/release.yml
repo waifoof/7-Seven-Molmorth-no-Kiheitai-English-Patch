@@ -20,10 +20,15 @@ jobs:
         run: |
           cd patches
           zip -9 ../Seven-English-Patch-v1.0.zip seven_en.molpatch seven_en.molpatch.2 seven_en.molpatch.3 seven_en.molpatch.4 seven_en.molpatch.5 apply_patch.py README_PATCH.md SLPS-25025_21F7F876.ini
+          cat xdelta/seven_en.xdelta.1 xdelta/seven_en.xdelta.2 xdelta/seven_en.xdelta.3 xdelta/seven_en.xdelta.4 xdelta/seven_en.xdelta.5 xdelta/seven_en.xdelta.6 > seven_en.xdelta
+          echo "26ae7015a2b4451d157849c0e76b6bf1  seven_en.xdelta" | md5sum -c
+          zip -9 ../Seven-English-Patch-v1.0-xdelta.zip seven_en.xdelta README_PATCH.md SLPS-25025_21F7F876.ini
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0
           name: v1.0
           body_path: .github/release-notes.md
           make_latest: true
-          files: Seven-English-Patch-v1.0.zip
+          files: |
+            Seven-English-Patch-v1.0.zip
+            Seven-English-Patch-v1.0-xdelta.zip

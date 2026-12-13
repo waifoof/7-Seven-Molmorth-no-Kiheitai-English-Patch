@@ -10,6 +10,16 @@ Game: *7 (Seven) ~Molmorth no Kiheitai~* (PS2, Japan, SLPS-25025, v2.00), includ
 - About 1.8 GB of free disk space.
 
 ## How to apply
+There are two ways. Both give the same image (MD5 `2ca1611c25df626020ef861e586beb3a`).
+
+### xdelta (Delta Patcher or xdelta3)
+Apply `seven_en.xdelta` to the retail dump. It needs this exact image:
+`7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso`, 3,846,078,464 bytes, MD5 `4d1e1480c94017a9705978c6f9ded527`.
+With xdelta3: `xdelta3 -d -s "7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso" seven_en.xdelta "Seven (English).iso"`.
+Delta Patcher can patch the original file in place, so keep a copy of your dump if you want the Japanese version.
+
+### Python patcher (molpatch)
+Works on any dump of the v2.00 disc, or on a folder of extracted disc files.
 ```
 python apply_patch.py seven_en.molpatch "7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso" "Seven (English).iso"
 ```
