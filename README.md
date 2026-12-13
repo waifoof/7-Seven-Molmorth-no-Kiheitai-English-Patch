@@ -26,7 +26,7 @@ Both give the same English image.
 ### With xdelta (easiest)
 
 1. You need the retail dump **7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso**: 3,846,078,464 bytes, MD5 `4d1e1480c94017a9705978c6f9ded527`. This repo does not include the game.
-2. Unzip `Seven-English-Patch-v1.0-xdelta.zip` and apply `seven_en.xdelta` to the ISO with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher), [xdelta3](https://github.com/jmacd/xdelta-gpl/releases). From a command prompt:
+2. Unzip `Seven-English-Patch-v1.0-xdelta.zip` and apply `seven_en.xdelta` to the ISO with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or [xdelta3](https://github.com/jmacd/xdelta-gpl/releases). From a command prompt:
 
    ```
    xdelta3 -d -s "7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).iso" seven_en.xdelta "Seven (English).iso"
