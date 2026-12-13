@@ -81,6 +81,10 @@ The patch hasn't been tried on a real PS2 yet. If you play it on a console, plea
 
 Please open an [issue](../../issues) with a screenshot and roughly where you were in the game. A PCSX2 savestate helps a lot.
 
+## Support
+
+If you'd like to support my work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/waifoof). It's completely optional: everything here stays free.
+
 ## Credits
 
 The game is © Namco / Bandai Namco. This is an unofficial fan translation, and the repo contains no game data.
