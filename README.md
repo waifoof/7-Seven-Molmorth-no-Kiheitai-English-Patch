@@ -1,6 +1,6 @@
 # 7 (Seven): The Cavalry of Molmorth — English Patch (PS2)
 
-An English translation of **セブン ～モールモースの騎兵隊～ (7 ~Molmorth no Kiheitai~)**, Namco's 2000 PlayStation 2 strategy RPG. A small band of cavalry sets out from a frontier village to gather the scattered Magic Stones and stand against the Demon King, in a world drawn like a hand-painted storybook.
+An English translation of **セブン ～モールモースの騎兵隊～ (7 \~Molmorth no Kiheitai\~)**, Namco's 2000 PlayStation 2 strategy RPG. A small band of cavalry sets out from a frontier village to gather the scattered Magic Stones and stand against the Demon King, in a world drawn like a hand-painted storybook.
 
 The patch covers the whole game: the main story, every menu and the hand-drawn labels, the movie subtitles, the ending credits, and the unlockable **Almesera Chronicles** mode.
 
